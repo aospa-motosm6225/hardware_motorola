@@ -1,5 +1,6 @@
 # Capsense
-genfscon sysfs /class/capsense    u:object_r:vendor_sysfs_capsense:s0
+genfscon sysfs /class/capsense              u:object_r:vendor_sysfs_capsense:s0
+genfscon sysfs /devices/virtual/capsense    u:object_r:vendor_sysfs_capsense:s0
 
 # Extcon
 genfscon sysfs /devices/platform/soc/soc:mmi,discrete-charging/extcon    u:object_r:sysfs_extcon:s0
