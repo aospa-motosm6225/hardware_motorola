@@ -9,6 +9,7 @@ service fps_hal.motorola /vendor/bin/hw/android.hardware.biometrics.fingerprint@
 
 service ets_hal /vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-ets
     override
+    disabled
     # "class hal" causes a race condition on some devices due to files created
     # in /data. As a workaround, postpone startup until later in boot once
     # /data is mounted.
@@ -19,6 +20,7 @@ service ets_hal /vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-servi
     
 service fpc_hal /vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-fpc
     override
+    disabled
     # "class hal" causes a race condition on some devices due to files created
     # in /data. As a workaround, postpone startup until later in boot once
     # /data is mounted.
