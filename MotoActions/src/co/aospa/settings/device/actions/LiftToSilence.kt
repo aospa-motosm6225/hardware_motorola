@@ -26,8 +26,8 @@ class LiftToSilence(
     private val sensorHelper: SensorHelper,
 ) : UpdatedStateNotifier {
 
-    private val telecomManager = context.getSystemService(TelecomManager::class.java)
-    private val telephonyManager = context.getSystemService(TelephonyManager::class.java)
+    private val telecomManager = context.getSystemService(TelecomManager::class.java)!!
+    private val telephonyManager = context.getSystemService(TelephonyManager::class.java)!!
     private val flatUpSensor: Sensor = sensorHelper.getSensor(SENSOR_TYPE_MMI_FLAT_UP)!!
     private val stowSensor: Sensor = sensorHelper.getSensor(SENSOR_TYPE_MMI_STOW)!!
 

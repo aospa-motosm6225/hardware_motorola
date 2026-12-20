@@ -28,7 +28,7 @@ class ChopForTorch(
 ) : UpdatedStateNotifier {
 
     private val cameraManager =
-        context.getSystemService(CameraManager::class.java).apply {
+        context.getSystemService(CameraManager::class.java)!!.apply {
             val callback =
                 object : TorchCallback() {
                     override fun onTorchModeChanged(cameraId: String, enabled: Boolean) {
@@ -53,7 +53,7 @@ class ChopForTorch(
                 }
             }
         }
-    private val vibrator = context.getSystemService(Vibrator::class.java)
+    private val vibrator = context.getSystemService(Vibrator::class.java)!!
     private val chopChopSensor: Sensor = sensorHelper.getSensor(SENSOR_TYPE_MMI_CHOP_CHOP)!!
     private val proximitySensor: Sensor = sensorHelper.getSensor(Sensor.TYPE_PROXIMITY)!!
 

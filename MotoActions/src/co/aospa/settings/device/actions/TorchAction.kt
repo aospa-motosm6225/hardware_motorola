@@ -17,7 +17,7 @@ import org.lineageos.settings.device.SensorAction
 class TorchAction(context: Context) : SensorAction {
 
     private val cameraManager =
-        context.getSystemService(CameraManager::class.java).apply {
+        context.getSystemService(CameraManager::class.java)!!.apply {
             val callback =
                 object : TorchCallback() {
                     override fun onTorchModeChanged(cameraId: String, enabled: Boolean) {
@@ -42,7 +42,7 @@ class TorchAction(context: Context) : SensorAction {
                 }
             }
         }
-    private val vibrator = context.getSystemService(Vibrator::class.java)
+    private val vibrator = context.getSystemService(Vibrator::class.java)!!
 
     private var rearCameraId: String? = null
 

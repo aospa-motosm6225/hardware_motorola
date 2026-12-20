@@ -30,7 +30,7 @@ class DozePulse(
     private val sensorHelper: SensorHelper,
 ) : UpdatedStateNotifier {
 
-    private val powerManager: PowerManager = context.getSystemService(PowerManager::class.java)
+    private val powerManager: PowerManager = context.getSystemService(PowerManager::class.java)!!
     private val wakeLock: WakeLock =
         powerManager.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "$TAG:WakeLock")
     private val flatUpSensor: Sensor = sensorHelper.getSensor(SENSOR_TYPE_MMI_FLAT_UP)!!

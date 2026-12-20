@@ -6,11 +6,13 @@
 
 package org.lineageos.settings.device
 
+import co.aospa.settings.device.R
+
 import android.os.Bundle
 import android.view.MenuItem
-import com.android.settingslib.widget.SettingsBasePreferenceFragment
+import androidx.preference.PreferenceFragmentCompat
 
-class ActionsPreferenceFragment : SettingsBasePreferenceFragment() {
+class ActionsPreferenceFragment : PreferenceFragmentCompat() {
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         setPreferencesFromResource(R.xml.actions_panel, rootKey)

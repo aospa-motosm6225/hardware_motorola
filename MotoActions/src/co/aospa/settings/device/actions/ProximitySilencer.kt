@@ -24,8 +24,8 @@ class ProximitySilencer(
     private val sensorHelper: SensorHelper,
 ) : UpdatedStateNotifier {
 
-    private val telecomManager = context.getSystemService(TelecomManager::class.java)
-    private val telephonyManager = context.getSystemService(TelephonyManager::class.java)
+    private val telecomManager = context.getSystemService(TelecomManager::class.java)!!
+    private val telephonyManager = context.getSystemService(TelephonyManager::class.java)!!
     private val proximitySensor: Sensor = sensorHelper.getSensor(Sensor.TYPE_PROXIMITY)!!
 
     private var isEnabled = false

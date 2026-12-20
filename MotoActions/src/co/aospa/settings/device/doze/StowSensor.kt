@@ -26,6 +26,8 @@ class StowSensor(
     private val dozePulseAction: DozePulseAction = DozePulseAction(context)
     private val stowSensor: Sensor = sensorHelper.getSensor(SENSOR_TYPE_MMI_STOW)!!
 
+    private var enabled = false
+
     private var lastStowed = false
     private var lastStowedTime = 0L
 

@@ -29,7 +29,7 @@ class FlipToMute(
 
     private val flatDownSensor: Sensor = sensorHelper.getSensor(SENSOR_TYPE_MMI_FLAT_DOWN)!!
     private val stowSensor: Sensor = sensorHelper.getSensor(SENSOR_TYPE_MMI_STOW)!!
-    private val notificationManager = context.getSystemService(NotificationManager::class.java)
+    private val notificationManager = context.getSystemService(NotificationManager::class.java)!!
 
     private var isEnabled = false
     private var isFlatDown = false

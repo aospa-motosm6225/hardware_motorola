@@ -27,6 +27,7 @@ class FlatUpSensor(
     private val flatUpSensor: Sensor = sensorHelper.getSensor(SENSOR_TYPE_MMI_FLAT_UP)!!
     private val stowSensor: Sensor = sensorHelper.getSensor(SENSOR_TYPE_MMI_STOW)!!
 
+    private var enabled = false
     private var isStowed = false
     private var lastFlatUp = false
 

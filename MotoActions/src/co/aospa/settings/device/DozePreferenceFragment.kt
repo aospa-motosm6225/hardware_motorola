@@ -6,6 +6,8 @@
 
 package org.lineageos.settings.device
 
+import co.aospa.settings.device.R
+
 import android.content.Context
 import android.os.Bundle
 import androidx.appcompat.app.AlertDialog
@@ -13,10 +15,10 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.SwitchPreferenceCompat
 import com.android.settingslib.widget.MainSwitchPreference
-import com.android.settingslib.widget.SettingsBasePreferenceFragment
+import androidx.preference.PreferenceFragmentCompat
 
 class DozePreferenceFragment :
-    SettingsBasePreferenceFragment(), Preference.OnPreferenceChangeListener {
+    PreferenceFragmentCompat(), Preference.OnPreferenceChangeListener {
 
     private lateinit var alwaysOnDisplayPreference: SwitchPreferenceCompat
     private lateinit var handwavePreference: SwitchPreferenceCompat
