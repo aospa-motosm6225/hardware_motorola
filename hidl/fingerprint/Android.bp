@@ -21,13 +21,3 @@ cc_binary {
     ],
 }
 
-cc_library_static {
-    name: "libudfps_extension.motorola",
-    srcs: ["UdfpsExtension.cpp"],
-    include_dirs: [
-        "frameworks/native/services/surfaceflinger/CompositionEngine/include"
-    ],
-    header_libs: [
-        "device_kernel_headers",
-    ],
-}
